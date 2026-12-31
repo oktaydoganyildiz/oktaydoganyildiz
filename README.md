@@ -15,8 +15,6 @@
 - SAP Business Data Cloud and Databricks
 - Migrations from SAP BW to Datasphere for international clients
 
-An agent is only as reliable as the model it queries, so I work on both sides.
-
 ## Open source
 
 **[SAC Excel add-in skill](https://github.com/oktaydoganyildiz/sac-excel-addin-skill)** teaches AI agents to work with the SAP Analytics Cloud add-in for Microsoft Excel. It covers the `SAP.*` formulas, migration from Analysis for Office, planning, and VBA automation.
